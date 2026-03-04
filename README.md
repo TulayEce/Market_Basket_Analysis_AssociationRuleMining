@@ -225,7 +225,7 @@ ipywidgets>=7.6.0    # Interactive widgets
 
 ## Documentation
 
-- **Full Report**: See [report/Market_Basket_Analysis_ProjectReport.pdf](https://github.com/TulayEce/Market_Basket_Analysis_AssociationRuleMining/blob/main/report/Market_Basket_Analysis_ProjectReport.pdf)
+- **Full Report**: [report/Market_Basket_Analysis_ProjectReport.pdf](https://github.com/TulayEce/Market_Basket_Analysis_AssociationRuleMining/blob/main/report/Market_Basket_Analysis_ProjectReport.pdf)
 - **EDA Notebook**: `notebooks/01_EDA.ipynb` - Data exploration and statistics
 - **Results Notebook**: `notebooks/02_results.ipynb` - Rule analysis and interactive demo
 
