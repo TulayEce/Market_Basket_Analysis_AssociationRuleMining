@@ -69,7 +69,7 @@ This project analyzes 9,835 grocery transactions to discover strong product asso
 
 ```bash
 # Clone the repository (or download the project)
-cd project_MBA
+cd Market_Basket_Analysis_AssociationRuleMining 
 
 # Install dependencies
 pip install -r requirements.txt
@@ -79,17 +79,17 @@ pip install -r requirements.txt
 
 ```bash
 # Run analysis with both algorithms
-python main.py --method both --min_support 0.01 --min_confidence 0.3
+python src/main.py --method both --min_support 0.01 --min_confidence 0.3
 
 # Run only FP-Growth (faster)
-python main.py --method fpgrowth --min_support 0.01 --min_confidence 0.3
+python src/main.py --method fpgrowth --min_support 0.01 --min_confidence 0.3
 
 # Get product recommendations
-python main.py --recommend "whole milk,yogurt" --top_n_recs 5
+python src/main.py --recommend "whole milk,yogurt" --top_n_recs 5
 
 # Try different parameter scenarios
-python main.py --method fpgrowth --min_support 0.005 --min_confidence 0.2  # Loose
-python main.py --method fpgrowth --min_support 0.02 --min_confidence 0.45   # Strict
+python src/main.py --method fpgrowth --min_support 0.005 --min_confidence 0.2  # Loose
+python src/main.py --method fpgrowth --min_support 0.02 --min_confidence 0.45   # Strict
 ```
 
 ---
@@ -225,7 +225,7 @@ ipywidgets>=7.6.0    # Interactive widgets
 
 ## Documentation
 
-- **Full Report**: See `Market_Basket_Analysis_ProjectReport.pdf`
+- **Full Report**: See [report/Market_Basket_Analysis_ProjectReport.pdf](https://github.com/TulayEce/Market_Basket_Analysis_AssociationRuleMining/blob/main/report/Market_Basket_Analysis_ProjectReport.pdf)
 - **EDA Notebook**: `notebooks/01_EDA.ipynb` - Data exploration and statistics
 - **Results Notebook**: `notebooks/02_results.ipynb` - Rule analysis and interactive demo
 
@@ -239,3 +239,4 @@ ipywidgets>=7.6.0    # Interactive widgets
 ---
 
 **Project Repository:** https://github.com/TulayEce/Market_Basket_Analysis_AssociationRuleMining.git 
+
